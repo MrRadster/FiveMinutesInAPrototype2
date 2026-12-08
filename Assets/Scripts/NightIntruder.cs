@@ -1,6 +1,5 @@
 using UnityEngine;
 
-// Each stop is a discrete move opportunity. Feet coordinates use the office scene's world space.
 public sealed class NightIntruder
 {
     public readonly struct Stop
@@ -55,7 +54,6 @@ public sealed class NightIntruder
         remaining = delay;
     }
 
-    // Returns true when this character enters the office.
     public bool Tick(float dt, string watchedFeed)
     {
         if (phase == route.Length - 1)
